@@ -1,7 +1,7 @@
 # Performance Audit 17 - 04 - 2023
 Voor deze performance test heb ik de website van Webflow gekozen. Ik heb deze website gekozen, omdat ik het wel relevant vind voor onze opleiding.
 
-Voor de perfomance test heb ik de website [PageSpeed Insights](https://pagespeed.web.dev/) gebruikt. Hier heb ik de URL van Webflow in gezet en toen kwam er een test uitslag uit die gemakkelijk [hier](https://pagespeed.web.dev/analysis/https-pagespeed-web-dev-analysis-https-www-artis-nl-nl-0d0bdo06iy/nas74ooo6v?form_factor=mobile) terug te zien is. Uit de test kwam naar voren dat de website op mobiel niet heel goed presteert en een score heeft van 33%, en dat hij voor de evaluatie van de site-vitaliteit niet geslaagd is. 
+Voor de perfomance test heb ik de website [PageSpeed Insights](https://pagespeed.web.dev/) gebruikt. Hier heb ik de URL van Webflow in gezet en toen kwam er een test uitslag uit die gemakkelijk [hier](https://pagespeed.web.dev/analysis/https-webflow-com/s59gghqd0h?form_factor=mobile) terug te zien is. Uit de test kwam naar voren dat de website op mobiel niet heel goed presteert en een score heeft van 33%, en dat hij voor de evaluatie van de site-vitaliteit niet geslaagd is. 
 
 Echter is de website voor desktop wel een stuk beter en heeft het een score van 72% en is die voor de evaluatie van de site-vitaliteit wel geslaagd is.
 
